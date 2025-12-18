@@ -84,7 +84,7 @@ tail -f logs/haplo_chr*.log
 
 
 ## Repository Structure 
-
+```
 .
 ├── config
 │   ├── default_template.yaml
@@ -101,6 +101,7 @@ tail -f logs/haplo_chr*.log
 ├── pbs_jobs
 ├── logs
 └── README.md
+```
 
 ## Requirements
 
