@@ -1,0 +1,27 @@
+pipeline:
+  step: all
+  threads: auto
+  gpu: false
+  gpu_id: 0
+
+data:
+  recombination_file: /app/Haploblock_Clusters_ElixirBH25/data/Halldorsson2019/aau1043_datas3
+  vcf: /app/Haploblock_Clusters_ElixirBH25/data/ALL.chr{CHR}.shapeit2_integrated_snvindels_v2a_27022019.GRCh38.phased.vcf.gz
+  ref: /app/Haploblock_Clusters_ElixirBH25/data/chr{CHR}.fa.gz
+  chr_map: /app/Haploblock_Clusters_ElixirBH25/data/chr_map
+  variants: null
+  samples_file: null
+
+outputs:
+  out_dir: /app/Haploblock_Clusters_ElixirBH25/haploblock_pipeline/out_dir/chr{CHR}/
+  boundaries_file: /app/Haploblock_Clusters_ElixirBH25/data/haploblock_boundaries_chr{CHR}.tsv
+  step2_out: /app/Haploblock_Clusters_ElixirBH25/haploblock_pipeline/out_dir/chr{CHR}
+  step3_input: /app/Haploblock_Clusters_ElixirBH25/haploblock_pipeline/out_dir/chr{CHR}/tmp/consensus_fasta
+  step3_output: /app/Haploblock_Clusters_ElixirBH25/haploblock_pipeline/out_dir/chr{CHR}/haploblock_phased_seq_merged
+  merged_consensus_dir: /app/Haploblock_Clusters_ElixirBH25/haploblock_pipeline/out_dir/chr{CHR}/haploblock_phased_seq_merged
+  variant_counts: /app/Haploblock_Clusters_ElixirBH25/haploblock_pipeline/out_dir/chr{CHR}/variant_counts.tsv
+  clusters_dir: /app/Haploblock_Clusters_ElixirBH25/haploblock_pipeline/out_dir/chr{CHR}/clusters
+
+chromosome:
+  number: {CHR}
+
